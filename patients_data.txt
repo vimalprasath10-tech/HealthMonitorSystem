@@ -1,0 +1,2 @@
+ID,Name,Age,HeartRate,Temperature,Status
+p001,vimal,21,78.0,37.693677311480684,Warning: Abnormal
